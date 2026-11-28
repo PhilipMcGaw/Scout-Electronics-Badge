@@ -17,3 +17,4 @@
 ===== Suppliers =====
 
   * [[sites:scouts-electronics-badge:sources:technobots-uk-supplier|Technobots: UK electronics and mechanical-parts supplier]]
+  * [[sites:scouts-electronics-badge:sources:toby-uk-supplier|Toby Electronics: UK component and interconnect supplier]]

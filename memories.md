@@ -1,5 +1,11 @@
 # Project memories
 
+## 2026-11-28 — Toby Electronics as a UK supplier candidate
+
+- **User direction:** Consider Toby Electronics for future Scouts Electronics Badge sourcing; the user notes its Banbury location.
+- **Source assessment:** Toby's current catalogue covers interconnects, PCB hardware, LEDs/light pipes, switches, passive components, and related categories. Its site says an account is needed to access pricing. Companies House lists the company as active with a Banbury registered office. The exact suitability, price, stock, and delivery of any part remain unassessed.
+- **Project outcome:** Added Toby as another candidate UK supplier, not a selection or endorsement. See the [Toby Electronics supplier reference](pages/sites/scouts-electronics-badge/sources/toby-uk-supplier.txt).
+
 ## 2026-11-28 — Technobots as a UK supplier candidate
 
 - **User direction:** The Technobots note is relevant to future Scouts Electronics Badge sourcing.
