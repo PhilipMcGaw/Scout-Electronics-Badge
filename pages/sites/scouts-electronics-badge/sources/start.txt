@@ -13,3 +13,7 @@
   * [[sites:scouts-electronics-badge:sources:make-electronics-review|Make Electronics Review]]
   * [[sites:scouts-electronics-badge:sources:iet-scout-electronics-badge-activity-pack-review|Iet Scout Electronics Badge Activity Pack Review]]
   * [[sites:scouts-electronics-badge:sources:iet-scout-electronics-badge-leaders-notes-review|Iet Scout Electronics Badge Leaders Notes Review]]
+
+===== Suppliers =====
+
+  * [[sites:scouts-electronics-badge:sources:technobots-uk-supplier|Technobots: UK electronics and mechanical-parts supplier]]
